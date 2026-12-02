@@ -1,6 +1,6 @@
 # WhatsApp Chat Browser
 
-![WhatsApp Chat Browser Screenshot](https://github.com/Jomolungma/WhatsAppChatBrowser/blob/main/screenshot.png)
+![WhatsApp Chat Browser Screenshot](https://raw.githubusercontent.com/Jomolungma/WhatsAppChatBrowser/main/screenshot.png)
 
 **WhatsApp Chat Browser** is a tool to render your archived WhatsApp
 and Telegram chats. **WhatsApp Chat Browser** reads your archived chats,
@@ -23,9 +23,10 @@ See below for more details.
 
 # Installation
 
-**WhatsApp Chat Browser** runs on Linux, Windows, and MacOS.
+**WhatsApp Chat Browser** runs wherever Python is available, including
+on Linux, Windows, and MacOS.
 
-- On Windows, you can download and run the `wacb.exe` executable
+- On Windows, you can download and run the Windows executable
   from the [latest release](https://github.com/Jomolungma/WhatsAppChatBrowser/releases/latest).
 
 - On any platform (including on Windows, if you do not want to or are
