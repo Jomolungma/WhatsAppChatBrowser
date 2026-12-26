@@ -1044,7 +1044,7 @@ class TelegramChatExportJsonChat(TelegramJsonChat):
 
     def loadMessagesFromJson(self, chatData, fileName=None, chatId=None):
         self.fileName = fileName
-        self.groupName = chatData["name"] if chatData["name"] else str(chatData["id"])
+        self.groupName = chatData["name"] if "name" in chatData and chatData["name"] else str(chatData["id"])
         for jsonMessage in chatData["messages"]:
             self.parseAndAddJsonMessage(jsonMessage)
 
